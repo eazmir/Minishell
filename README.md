@@ -1,0 +1,1 @@
+![Screenshot showing the program](image/Minishell.png)

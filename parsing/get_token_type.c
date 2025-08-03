@@ -1,0 +1,30 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   get_token_type.c                                   :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: haitaabe <haitaabe@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/06/26 16:00:51 by haitaabe          #+#    #+#             */
+/*   Updated: 2025/07/19 17:55:59 by haitaabe         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "parsing.h"
+
+t_token_type	get_token_type(char *str)
+{
+	if (!str)
+		return (WORD);
+	if (!ft_strcmp(str, "|"))
+		return (PIPE);
+	if (!ft_strcmp(str, "<"))
+		return (REDIR_IN);
+	if (!ft_strcmp(str, ">"))
+		return (REDIR_OUT);
+	if (!ft_strcmp(str, ">>"))
+		return (APPEND);
+	if (!ft_strcmp(str, "<<"))
+		return (HEREDOC);
+	return (WORD);
+}

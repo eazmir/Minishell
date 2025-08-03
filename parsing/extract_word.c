@@ -1,0 +1,28 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   extract_word.c                                     :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: haitaabe <haitaabe@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/06/26 16:01:22 by haitaabe          #+#    #+#             */
+/*   Updated: 2025/07/19 17:49:21 by haitaabe         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "parsing.h"
+
+char	*extract_word(const char *input, int *i)
+{
+	int	start;
+	int	len;
+
+	start = *i;
+	len = 0;
+	while (input[*i] && !is_space(input[*i]))
+	{
+		(*i)++;
+		len++;
+	}
+	return (ft_substr(input, start, len));
+}
