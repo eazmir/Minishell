@@ -1,3 +1,5 @@
+# *This project has been created as part of the 42 curriculum by eazmir.*
+
 # Minishell
 
 ![Language](https://img.shields.io/badge/language-C-blue)
